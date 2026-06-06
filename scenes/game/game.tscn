@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bq3onut7tg2wc"]
+
+[ext_resource type="PackedScene" uid="uid://e2ta61o8vjju" path="res://scenes/levels/test level/test_level.tscn" id="1_7h61r"]
+[ext_resource type="PackedScene" uid="uid://8tqstk1uc6g6" path="res://scenes/max/max.tscn" id="1_sul5r"]
+
+[node name="Game" type="Node" unique_id=1244927606]
+
+[node name="World" type="Node2D" parent="." unique_id=98083214]
+
+[node name="TestLevel" parent="World" unique_id=333510469 instance=ExtResource("1_7h61r")]
+position = Vector2(-5, 844)
+scale = Vector2(5.35, 1)
+
+[node name="Max" parent="." unique_id=1574201370 instance=ExtResource("1_sul5r")]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1682403367]
+zoom = Vector2(0.38, 0.38)
