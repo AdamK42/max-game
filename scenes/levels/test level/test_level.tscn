@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://e2ta61o8vjju"]
+
+[ext_resource type="Texture2D" uid="uid://dq4dh4sim02hg" path="res://scenes/levels/test level/Sprite-0001.png" id="1_01s52"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w386b"]
+size = Vector2(1000, 500)
+
+[node name="TestLevel" type="StaticBody2D" unique_id=1457714036]
+collision_layer = 2
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1565371098]
+texture = ExtResource("1_01s52")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1335118807]
+shape = SubResource("RectangleShape2D_w386b")
