@@ -1,8 +1,19 @@
 class_name Player extends CharacterBody2D
 
-@export var speed: int = 500
-@export var jump: int = 300
-
+@export var MOVE_ACCELERATION: float = 600
+@export var MAX_SPEED: float = 500
+@export var JUMP_VELOCITY: float = 600
+@export var GRAVITY: float = 980
 
 func _physics_process(delta: float) -> void:
-	pass
+	
+	# Poll input
+	var movement_input: float = Input.get_axis("move_left", "move_right")
+	var jump_input: bool = Input.is_action_just_pressed("jump") and is_on_floor()
+	
+	# Add velocity to character
+	velocity.x = movement_input * minf( abs( velocity.x + ( movement_input * MOVE_ACCELERATION * delta ) ) , MAX_SPEED )
+	if jump_input:
+		velocity.y -= JUMP_VELOCITY
+	velocity.y += GRAVITY * delta
+	move_and_slide()
