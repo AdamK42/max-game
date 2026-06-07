@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bxq16cmamka6"
-path="res://.godot/imported/Sprite-0001.png-a2e42f1f0d9e3762800f8c8335ec3f0b.ctex"
+uid="uid://dlsno0ma3jq8t"
+path="res://.godot/imported/2.png-fcd8c3fb359c6ee2ea19b350a778df23.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://scenes/max/Sprite-0001.png"
-dest_files=["res://.godot/imported/Sprite-0001.png-a2e42f1f0d9e3762800f8c8335ec3f0b.ctex"]
+source_file="res://assets/max sprites/walk cycle/2.png"
+dest_files=["res://.godot/imported/2.png-fcd8c3fb359c6ee2ea19b350a778df23.ctex"]
 
 [params]
 

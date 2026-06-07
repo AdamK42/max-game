@@ -1,0 +1,42 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dm6mfy8motmrv"]
+
+[ext_resource type="Texture2D" uid="uid://cybfuyuwx8er8" path="res://assets/max sprites/walk cycle/1.png" id="1_slqyn"]
+[ext_resource type="Texture2D" uid="uid://dlsno0ma3jq8t" path="res://assets/max sprites/walk cycle/2.png" id="2_j240o"]
+[ext_resource type="Texture2D" uid="uid://pu8s0ydh27f0" path="res://assets/max sprites/walk cycle/3.png" id="3_84vtq"]
+[ext_resource type="Texture2D" uid="uid://bd2hy0iir4fef" path="res://assets/max sprites/walk cycle/4.png" id="4_46jrm"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_j240o")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_slqyn")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_slqyn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_j240o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_84vtq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_46jrm")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]

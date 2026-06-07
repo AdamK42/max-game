@@ -1,17 +1,19 @@
 [gd_scene format=3 uid="uid://8tqstk1uc6g6"]
 
-[ext_resource type="SpriteFrames" uid="uid://dm6mfy8motmrv" path="res://scenes/max/temp-sprite-frames.tres" id="1_17fes"]
-[ext_resource type="Script" uid="uid://bcupqjuwft60" path="res://scenes/max/max.gd" id="1_yn3bn"]
+[ext_resource type="SpriteFrames" uid="uid://dm6mfy8motmrv" path="res://scenes/max/sprite_frames.tres" id="1_17fes"]
+[ext_resource type="Script" uid="uid://bcupqjuwft60" path="res://scenes/max/Player.gd" id="1_yn3bn"]
 [ext_resource type="Shape2D" uid="uid://cjnhrm05b2o4p" path="res://scenes/max/capsule_shape_2d.tres" id="2_t3uk8"]
 
 [node name="Max" type="CharacterBody2D" unique_id=1574201370]
 collision_mask = 6
 script = ExtResource("1_yn3bn")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=961738165]
-position = Vector2(-2, -454)
-sprite_frames = ExtResource("1_17fes")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=657737234]
 position = Vector2(0, -466)
 shape = ExtResource("2_t3uk8")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=961738165]
+position = Vector2(0, -500)
+sprite_frames = ExtResource("1_17fes")
+animation = &"idle"
+autoplay = "idle"
